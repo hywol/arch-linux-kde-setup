@@ -32,6 +32,7 @@ echo "Setup Desktop..."
     cp plasmalogin.conf /etc/;
     cp locale.conf /etc/;
     cp locale.gen /etc/;
+    cp nanorc /etc;
     cp /usr/share/pixmaps/archlinux-logo.svg /usr/share/icons/hicolor/scalable/apps/start-here.svg;
     locale-gen;
 }
