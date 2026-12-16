@@ -8,7 +8,7 @@ echo "Installing Necessary components..."
 
 echo "Installing Necessary Fonts..."
 {
-    pacman -S noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-hack ttf-dejavu ttf-liberation ttf-roboto ttf-roboto-mono ttf-ubuntu-font-family inter-font adwaita-fonts ttf-adwaitamono-nerd --noconfirm;
+    pacman -S noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-hack ttf-dejavu ttf-liberation ttf-roboto ttf-roboto-mono ttf-ubuntu-font-family inter-font adwaita-fonts ttf-adwaitamono-nerd nano-syntax-highlighting--noconfirm;
 }
 
 echo "Installing KDE Plasma Desktop and Essential Apps..."
@@ -17,7 +17,7 @@ echo "Installing KDE Plasma Desktop and Essential Apps..."
     pacman -S firefox libreoffice-fresh libreoffice-fresh-ko unixodbc postgresql-libs thunderbird libotr hunspell-en_us --noconfirm;
     pacman -S kpat kmines knights gnuchess kmahjongg ksudoku --noconfirm;
     pacman -S fcitx5 fcitx5-hangul fcitx5-qt fcitx5-gtk fcitx5-configtool --noconfirm;
-    pacman -Rnn oxygen oxygen-sounds oxygen-icons plymouth-kcm --noconfirm;
+    pacman -Rnn oxygen oxygen-sounds oxygen-cursors oxygen-icons plymouth-kcm --noconfirm;
 }
 
 echo "Setup Desktop..."
