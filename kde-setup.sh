@@ -8,7 +8,7 @@ echo "Installing Necessary components..."
 
 echo "Installing Necessary Fonts..."
 {
-    pacman -S noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-hack ttf-dejavu ttf-liberation ttf-roboto ttf-roboto-mono ttf-ubuntu-font-family inter-font adwaita-fonts ttf-adwaitamono-nerd nano-syntax-highlighting--noconfirm;
+    pacman -S noto-fonts noto-fonts-cjk noto-fonts-emoji ttf-hack ttf-dejavu ttf-liberation ttf-roboto ttf-roboto-mono ttf-ubuntu-font-family inter-font nano-syntax-highlighting --noconfirm;
 }
 
 echo "Installing KDE Plasma Desktop and Essential Apps..."
